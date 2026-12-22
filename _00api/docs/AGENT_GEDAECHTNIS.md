@@ -1,6 +1,6 @@
 # Agent-Gedächtnis rv1393
 
-Stand: 22. Dezember 2026, 23:20 Uhr (Europe/Amsterdam)
+Stand: 22. Dezember 2026, 23:28 Uhr (Europe/Amsterdam)
 
 Diese Datei ist das Gedächtnis für neue Cursor-Läufe auf dem Server. Chat-Verläufe aus der Cursor-Desktop-Liste sind hier nicht verfügbar. Wahrheit liegt in Dateien.
 
@@ -19,13 +19,15 @@ Diese Datei ist das Gedächtnis für neue Cursor-Läufe auf dem Server. Chat-Ver
 - GitHub nur für Repos, die das Cursor-Konto freigibt
 - Google Drive und Slack, wenn in der Sitzung verbunden
 - Mail über `python3 /var/smsonline/_00api/cursor-mail/mail.py` (Standardkonto `as01`)
+- Dropbox ist gewünscht, in dieser Slack-Sitzung aber noch nicht verbunden
 
 ## Was ein neuer Lauf nicht sieht
 
 - Die Cursor-Chat-Liste (Desktop/Web), auch nicht zum Fortsetzen
 - Dateien auf dem MacBook, außer ein eigener Lauf startet dort mit `worker=`
-- Canva-MCP, solange die Anmeldung fehlt
-- OpenArt in dieser Slack-Sitzung, obwohl `mcp.json` den Server nennt
+- Dropbox, solange das Dropbox-Plugin in Cursor nicht angemeldet ist
+- Der alte Server-Token `/root/.dropbox_rochade_token` ist ungültig (Rochade-Backup)
+- Canva und OpenArt sind aktuell nicht nötig
 - GitHub `MyLittleStory/pdf-repair` (lokal vorhanden, GitHub-App sieht das Repo nicht)
 - Schreibrechte auf `MyLittleStory/mylittlestory`, `admin-frontend`, `book-generator` (nur lesen)
 
@@ -76,6 +78,8 @@ Bei Widerspruch zwischen älteren Dokus und laufendem Code gilt der Code plus di
 | PDF-Repair lokal | `/var/smsonline/github/pdf-repair/` |
 | Websites | `/var/www/` (`mylittlemusic.de`, `sowitzig.de`, `festweg.de`, …) |
 | Mail | `_00api/cursor-mail/` |
+| Dropbox | noch nicht verbunden; MacBook-Ordner unter `~/Dropbox/` |
+| Rochade-Backup | `/var/www/rochade-steele-kray.de/backup.sh` |
 | Gesamtprozess | `_00api/docs/GESAMTPROZESS.md` |
 
 ## GitHub, soweit dieser Lauf es sieht
