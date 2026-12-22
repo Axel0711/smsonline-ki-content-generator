@@ -1,0 +1,14 @@
+---
+description: Beim Start das Server-Gedächtnis lesen, bevor Projekte gesucht werden
+alwaysApply: true
+---
+
+# Server-Gedächtnis
+
+Du arbeitest auf `rv1393` in `/var/smsonline`. Alte Cursor-Chats aus der Desktop-Liste sind hier nicht sichtbar.
+
+Vor jeder Projektarbeit zuerst lesen:
+
+`/var/smsonline/_00api/docs/AGENT_GEDAECHTNIS.md`
+
+Danach die dort genannten Fachdateien, nicht den Chat-Verlauf. Keine Secrets, Tokens oder Kundendaten in Notizen, Slack oder Mails schreiben.
