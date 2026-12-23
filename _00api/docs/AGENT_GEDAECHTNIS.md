@@ -1,6 +1,6 @@
 # Agent-Gedächtnis rv1393
 
-Stand: 22. Dezember 2026, 23:28 Uhr (Europe/Amsterdam)
+Stand: 23. Dezember 2026, 10:52 Uhr (Europe/Amsterdam)
 
 Diese Datei ist das Gedächtnis für neue Cursor-Läufe auf dem Server. Chat-Verläufe aus der Cursor-Desktop-Liste sind hier nicht verfügbar. Wahrheit liegt in Dateien.
 
@@ -25,7 +25,7 @@ Diese Datei ist das Gedächtnis für neue Cursor-Läufe auf dem Server. Chat-Ver
 
 - Die Cursor-Chat-Liste (Desktop/Web), auch nicht zum Fortsetzen
 - Dateien auf dem MacBook, außer ein eigener Lauf startet dort mit `worker=`
-- Dropbox, solange das Dropbox-Plugin in Cursor nicht angemeldet ist
+- Dropbox, solange es nicht unter Anpassen bzw. in der Web-App verbunden ist
 - Der alte Server-Token `/root/.dropbox_rochade_token` ist ungültig (Rochade-Backup)
 - Canva und OpenArt sind aktuell nicht nötig
 - GitHub `MyLittleStory/pdf-repair` (lokal vorhanden, GitHub-App sieht das Repo nicht)
