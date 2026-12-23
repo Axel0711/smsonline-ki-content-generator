@@ -1,0 +1,16 @@
+---
+description: Menüpfade erst nennen, nachdem die aktuelle Oberfläche tagesaktuell geprüft ist
+alwaysApply: true
+---
+
+# UI-Navigation nur nach aktuellem Abgleich
+
+Bevor du Klickwege, Menünamen oder Tastenkürzel nennst:
+
+1. Prüfe die aktuelle offizielle Doku am selben Tag.
+2. Prüfe Screenshots oder sichtbare Beschriftungen des Nutzers.
+3. Nenne nur Labels, die dort wirklich stehen.
+
+Nicht aus dem Gedächtnis navigieren. Alte Namen wie `Tools & MCP` oder englisches `Customize` nicht verwenden, wenn die Oberfläche anders heißt.
+
+Beispiel: In der deutschen Agents-Ansicht heißt der Eintrag `Anpassen`, nicht `Customize`. Fehlt ein erwarteter Punkt, zuerst die sichtbaren Labels abgleichen, dann den Weg nennen.
