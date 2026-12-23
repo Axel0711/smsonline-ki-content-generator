@@ -1,6 +1,6 @@
 # Agent-Gedächtnis rv1393
 
-Stand: 23. Dezember 2026, 10:52 Uhr (Europe/Amsterdam)
+Stand: 23. Dezember 2026, 11:14 Uhr (Europe/Amsterdam)
 
 Diese Datei ist das Gedächtnis für neue Cursor-Läufe auf dem Server. Chat-Verläufe aus der Cursor-Desktop-Liste sind hier nicht verfügbar. Wahrheit liegt in Dateien.
 
@@ -17,17 +17,18 @@ Diese Datei ist das Gedächtnis für neue Cursor-Läufe auf dem Server. Chat-Ver
 - Dateien unter `/var/smsonline` und `/var/www`
 - Laufende Dienste auf diesem Server
 - GitHub nur für Repos, die das Cursor-Konto freigibt
-- Google Drive und Slack, wenn in der Sitzung verbunden
+- Google Drive, Google Sheets, Google Kalender, Gmail und Slack, wenn in der Sitzung verbunden
+- Dropbox, Konto `as@smsonline.de`
+- OpenArt, Konto `0711axel@gmail.com`
+- Fal ist verbunden, das Konto hat aber keine Credits
 - Mail über `python3 /var/smsonline/_00api/cursor-mail/mail.py` (Standardkonto `as01`)
-- Dropbox ist gewünscht, in dieser Slack-Sitzung aber noch nicht verbunden
 
 ## Was ein neuer Lauf nicht sieht
 
 - Die Cursor-Chat-Liste (Desktop/Web), auch nicht zum Fortsetzen
 - Dateien auf dem MacBook, außer ein eigener Lauf startet dort mit `worker=`
-- Dropbox, solange es nicht unter Anpassen bzw. in der Web-App verbunden ist
+- Canva, Google Docs und Mailchimp, solange die Anmeldung fehlt
 - Der alte Server-Token `/root/.dropbox_rochade_token` ist ungültig (Rochade-Backup)
-- Canva und OpenArt sind aktuell nicht nötig
 - GitHub `MyLittleStory/pdf-repair` (lokal vorhanden, GitHub-App sieht das Repo nicht)
 - Schreibrechte auf `MyLittleStory/mylittlestory`, `admin-frontend`, `book-generator` (nur lesen)
 
@@ -78,7 +79,7 @@ Bei Widerspruch zwischen älteren Dokus und laufendem Code gilt der Code plus di
 | PDF-Repair lokal | `/var/smsonline/github/pdf-repair/` |
 | Websites | `/var/www/` (`mylittlemusic.de`, `sowitzig.de`, `festweg.de`, …) |
 | Mail | `_00api/cursor-mail/` |
-| Dropbox | noch nicht verbunden; MacBook-Ordner unter `~/Dropbox/` |
+| Dropbox | verbunden, Konto `as@smsonline.de` |
 | Rochade-Backup | `/var/www/rochade-steele-kray.de/backup.sh` |
 | Gesamtprozess | `_00api/docs/GESAMTPROZESS.md` |
 
